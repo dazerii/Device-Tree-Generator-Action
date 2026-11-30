@@ -63,7 +63,7 @@ jobs:
             echo "boot.img file found!"
             
          elif [ -f ./TWRP_X6525B_touchfix.img ]; then
-            echo "RECOVERY_TYPE=boot" >> $GITHUB_ENV
+            echo "RECOVERY_TYPE=TWRP_X6525B_touchfix.img" >> $GITHUB_ENV
             echo "boot.img file found!"
         elif [ -f ./vendor_boot.img ]; then
             echo "RECOVERY_TYPE=vendor_boot" >> $GITHUB_ENV
